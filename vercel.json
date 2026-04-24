@@ -1,0 +1,18 @@
+{
+    "routes": [
+        {
+            "src": "/Build/StreamingAssets_Mobile/(.*)",
+            "dest": "/Build/StreamingAssets_Mobile/$1",
+            "headers": {
+                "Access-Control-Allow-Origin": "*"
+            }
+        },
+        {
+            "src": "/Build/StreamingAssets_PC/(.*)",
+            "dest": "/Build/StreamingAssets_PC/$1",
+            "headers": {
+                "Access-Control-Allow-Origin": "*"
+            }
+        }
+    ]
+}
